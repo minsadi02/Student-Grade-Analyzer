@@ -1,0 +1,50 @@
+[
+    {
+        "name": "charith",
+        "student_id": "003",
+        "marks": {
+            "Mathematics": 23.0,
+            "English": 45.0,
+            "Science": 67.0,
+            "ICT": 87.0,
+            "History": 90.0
+        },
+        "total": 312.0,
+        "average": 62.4,
+        "grade": "C",
+        "status": "FAIL",
+        "performance": "Good"
+    },
+    {
+        "name": "mins",
+        "student_id": "001",
+        "marks": {
+            "Mathematics": 90.0,
+            "English": 67.0,
+            "Science": 56.0,
+            "ICT": 89.0,
+            "History": 70.0
+        },
+        "total": 372.0,
+        "average": 74.4,
+        "grade": "B",
+        "status": "PASS",
+        "performance": "Very Good"
+    },
+    {
+        "name": "ashini",
+        "student_id": "002",
+        "marks": {
+            "Mathematics": 90.0,
+            "English": 45.0,
+            "Science": 23.0,
+            "ICT": 89.0,
+            "History": 90.0
+        },
+        "total": 337.0,
+        "average": 67.4,
+        "grade": "B",
+        "status": "FAIL",
+        "performance": "Very Good"
+    }
+]
